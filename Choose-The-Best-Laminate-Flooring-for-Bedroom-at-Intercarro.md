@@ -1,1 +1,0 @@
-Intercarro een van de toonaangevende tegels bedrijf biedt de beste [**Laminaat vloeren**](https://www.intercarro.be/design-tegels/interior-design/tegels-laminaat-parket-slaapkamer/) voor de slaapkamer. Bezoek onze toonzalen en krijg meer informatie over **parket en laminaat** met behulp van beroeps.
